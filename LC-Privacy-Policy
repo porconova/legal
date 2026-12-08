@@ -1,0 +1,76 @@
+Location Changer for Safari — Privacy Policy
+Last updated: December 8, 2026
+
+The short version: Location Changer does not collect, transmit, or sell any of
+your data. Everything the app does happens on your device.
+
+DEVELOPER
+Location Changer is developed by Dzianis Milasheuski, an individual developer
+based in Lithuania. Questions about this policy: info@porconova.com
+
+WHAT I COLLECT
+Nothing. Location Changer has no analytics, no ads, no accounts, and no servers
+that receive your data. There is no sign-up and no login. I do not know who you
+are, which sites you visit, or which city you choose.
+
+HOW THE APP WORKS
+- The Safari extension gives websites the location and time zone of the city you
+  pick, instead of your device's own. It does this inside Safari, on your device.
+- The app does not read your real location. It does not use Location Services or
+  GPS, and it never asks for location permission.
+- The list of cities ships inside the app. Searching for a city, or reading
+  coordinates from a map link you paste, happens on your device; nothing is sent
+  to a server.
+- Your settings (chosen city, favorite cities, sites where it is paused, per-site
+  cities and your own places) are stored on your device. If you use Pro, per-site
+  rules and places can sync through your own private iCloud account (Apple's
+  Key-Value Storage) to your other devices signed in to the same Apple Account;
+  I cannot see them.
+
+WHAT LEAVES YOUR DEVICE
+Nothing is sent to me. The "Test in Safari" button opens a public third-party
+test page (browserleaks.com) in Safari so you can see what websites see; that
+site is governed by its own privacy policy. Websites you visit receive the
+location and time zone of the city you picked, not your real ones.
+
+PERMISSIONS
+The "All Websites" permission is required so the extension can set the location
+and time zone on the sites you open. Safari describes this as the ability to
+"see your browsing history": technically, the extension can read the address of
+the page you are on. It uses that address only to apply your settings for that
+site (for example, a different city or a pause), on your device, in the moment.
+It does not record, store, or transmit your browsing history anywhere. Only the
+site addresses you add to your own rules are saved.
+
+NOT A VPN
+Location Changer does not change your IP address or route your traffic. Your
+internet provider and the websites you visit can still see your IP address.
+
+PURCHASES
+Location Changer Pro is sold through Apple's In-App Purchase. Apple, not the
+developer, processes payment. I receive no personal or payment information. You
+can manage or cancel a subscription in Settings → [Your Name] → Subscriptions on
+your device.
+
+YOUR RIGHTS
+Because the app collects no personal information on the developer's side, there
+is no developer-held data for you to access, correct, export, or delete.
+- Data stored on your device can be removed by deleting the app, or by deleting
+  individual items inside it.
+- Data stored in your iCloud account can be removed by turning off iCloud for the
+  app or by deleting it from your iCloud storage in Settings.
+- An active subscription can be cancelled in your Apple Account subscriptions.
+
+CHILDREN
+Location Changer is a browser utility. It is not directed at children under the
+age of 13 and does not knowingly collect any data from children.
+
+REGULATORY NOTES
+The app is designed so that no directly identifying personal information (name,
+email, IP address, location, advertising identifier, account ID) is collected by
+the developer or by any third party the developer uses. Where Apple acts as a
+processor for purchases and iCloud, those activities are governed by Apple's own
+privacy policy.
+
+CONTACT
+Questions or concerns: info@porconova.com
