@@ -1,0 +1,135 @@
+NoMark — Privacy Policy
+Last updated: November 26, 2026
+
+The short version: NoMark does not collect, transmit, or sell any of your data.
+Your files are opened by the app, cleaned on your device, and never leave it
+unless you share or save them yourself.
+
+DEVELOPER
+NoMark is developed by Dzianis Milasheuski, an individual developer based in
+Lithuania. Questions about this policy: info@porconova.com
+
+WHAT WE COLLECT
+Nothing. NoMark has no analytics, no ads, no accounts, and no servers that
+receive your data. There is no sign-up and no login. The app makes no network
+requests of its own: the only network activity is Apple's own In-App Purchase
+system when you buy or restore Pro. We do not know who you are, which files you
+clean, what they contain, or what was found in them.
+
+HOW THE APP WORKS
+- You choose the files. Photos, videos and PDFs reach the app only when you pick
+  them from Photos or Files, drop them onto the app, hand them over from the
+  Share sheet or a Shortcut, or (on the Mac) open them from Finder. The app never
+  scans your library, your folders or your disk on its own.
+- Scanning and cleaning happen entirely on the device, using Apple's ImageIO,
+  AVFoundation and PDFKit frameworks and the app's own file parsers. The
+  metadata the app finds — location, camera and device details, dates, author
+  and software names, AI and provenance labels, PDF document properties — is
+  shown to you so you can decide what to remove. It is held in memory while the
+  batch is open and is not stored afterwards.
+- Cleaned copies are written into the app's own container on your device until
+  you save, share or discard them. Ending a batch deletes that working copy.
+  On the Mac, cleaned copies are saved next to the originals or into a folder
+  you chose; the app can only write where you have granted access.
+- Originals are never modified unless you explicitly choose "Replace originals",
+  and on iPhone and iPad deleting a photo from your library always goes through
+  Apple's own confirmation.
+- The app keeps a short history of your recent batches: the date, how many
+  files were cleaned and how many items were removed. It never records file
+  names, contents, locations or any of the metadata it removed. You can clear
+  this history at any time in Settings.
+- Settings — which categories are removed by default, naming of cleaned copies,
+  whether originals are kept — are stored in the app's own preferences on the
+  device. On the Mac, folders you have granted access to are remembered as
+  security-scoped bookmarks so the app can write there again; you can revoke
+  them by removing the folder or reinstalling the app.
+- The free plan's daily counter (how many files were cleaned today) is stored in
+  the app's preferences. On iPhone and iPad it is shared with the Clean & Share
+  extension through an App Group (group.app.nomark) that only NoMark and its
+  own extension can read.
+- "Review in NoMark" from the Share sheet copies the shared files into that same
+  App Group container so the app can open them. They are removed once imported,
+  or after one day if the app is never opened.
+- Shortcuts actions (Clean Files, Scan Files, Clean Clipboard) run the same
+  on-device engine. Cleaned files produced for a shortcut are kept in a
+  temporary folder for the running shortcut to read and are removed after a day.
+
+WHAT LEAVES YOUR DEVICE
+Only what you export yourself, and only where you send it. A cleaned file saved
+to Photos or Files, shared through the share sheet, handed to another app by a
+Shortcut, or saved next to its original on the Mac goes exactly where you choose
+to put it. A report you copy or export describes the metadata found in your
+files and goes wherever you paste or save it. Nothing is sent automatically, and
+nothing is sent to us.
+
+PERMISSIONS
+- Photos. Optional. Asked for when you first pick from Photos. With library
+  access the app can export the original files of the photos you pick (which
+  keeps Live Photo pairs together), save cleaned copies back to your library,
+  and — only when you choose "Replace originals" — ask the system to delete the
+  originals. A replacing copy takes over the original's place in your library:
+  its capture date, favourite and hidden status and album membership are copied
+  to it inside Photos. Originals that also hold a RAW file or an edit history
+  are kept rather than deleted, because deleting them would remove more than
+  the cleaned copy replaces. With Limited access only the photos you selected are visible to the
+  app. Without access you can still pick photos through the system picker, which
+  hands over copies without library permission. Revoke or change it any time in
+  Settings → Privacy & Security → Photos.
+- Files and folders. Access is granted per pick through the system file picker
+  (and, on the Mac, per folder you open or confirm). The app reads only what you
+  chose and writes only where you allowed.
+- Notifications (Mac only). Optional. Used to tell you when a Finder Service has finished cleaning. Nothing else is ever sent as a notification.
+- The app uses no camera, microphone, location, contacts, calendar, health,
+  Bluetooth or motion data, and requests no such permission.
+
+PURCHASES
+NoMark Pro is sold through Apple's In-App Purchase, as a subscription (monthly
+or yearly) or a one-time Lifetime purchase. Apple, not the developer, processes
+payment. We receive no personal or payment information. Whether this device
+holds a valid purchase is read on the device from Apple's StoreKit; the app
+caches that answer and, for a subscription, its renewal date in its own
+preferences, so the Clean & Share extension and Shortcuts can honour it
+offline. When the cached date has passed they ask StoreKit again on the
+device. None of this is sent to the developer. You can manage or cancel a
+subscription in Settings → [Your Name] → Subscriptions on your device.
+
+YOUR RIGHTS
+Because the app collects no personal information on the developer's side, there
+is no developer-held data for you to access, correct, export, or delete.
+- Data stored on your device can be removed by deleting the app, or piece by
+  piece inside it: recent-batch history can be cleared in Settings, cleaned
+  copies are deleted when a batch ends or when you discard them, and settings
+  can be reset to defaults.
+- Everything the app produces — cleaned files and reports — is already in your
+  hands, in the locations you chose.
+- An active subscription can be cancelled in your Apple Account subscriptions.
+
+CHILDREN
+NoMark is a file utility. It is not directed at children under the age of 13
+and does not knowingly collect any data from children.
+
+WHAT THE APP CANNOT REMOVE
+NoMark removes metadata: information stored alongside the picture, video or
+document rather than in it. It does not alter pixels, audio, video frames or
+page content, and therefore cannot remove anything that is part of the content
+itself — faces, licence plates, street signs, text on a page, visible
+watermarks, or invisible pixel-level watermarks such as those some AI tools
+embed in the image data. Removing metadata from a file also does not change any
+copy of that file that already exists elsewhere. The app re-checks every cleaned
+copy before handing it over and refuses to deliver a file that still contains
+what you asked to remove; even so, no tool can promise that a file it has never
+seen the format of carries no identifying information.
+
+REGULATORY NOTES
+The app is designed so that no directly identifying personal information (name,
+email, IP address, advertising identifier, account ID) is collected by the
+developer or by any third party the developer uses. The metadata in your files —
+locations, dates, device serial numbers, author names — is personal data, and it
+is processed entirely on your device, under your control, and is never
+transmitted to the developer. Where Apple acts as a processor for purchases,
+those activities are governed by Apple's own privacy policy. If you use the app
+in a professional or organisational context, you remain the controller of the
+files you process with it under applicable law.
+
+CONTACT
+Questions or concerns: info@porconova.com
