@@ -1,0 +1,98 @@
+Talk Clock — Privacy Policy
+Last updated: September 25, 2026
+
+The short version: Talk Clock does not collect, transmit, or sell any of your
+data. Everything the app does happens on your devices and on your own Wi-Fi.
+
+DEVELOPER
+Talk Clock is developed by Dzianis Milasheuski, an individual developer based
+in Lithuania. Questions about this policy: info@porconova.com
+
+WHAT WE COLLECT
+Nothing. Talk Clock has no analytics, no ads, no accounts, and no servers that
+receive your data. There is no sign-up and no login. We do not know who you
+are, what you time, which cues you send, or who connects to your display.
+
+HOW THE APP WORKS
+- One device runs the display — an iPhone, iPad, Mac or Apple TV: a countdown
+  for the speaker and the cues an operator sends. The display runs a small web
+  server on your local network so that a browser, or Talk Clock on another
+  device, can control it.
+- The remote and the display exchange only what you see on screen: the timer
+  length and state, the cue text, and the settings you chose, and a remote
+  running Talk Clock says whether it holds Talk Clock Pro. This traffic
+  stays on the local network you are connected to. It is not relayed through
+  the internet and it is not sent to us.
+- Your settings — the last timer length, the warning thresholds, saved cue
+  presets, the display name — are stored on your device only.
+- To let remotes find the display by name, the display advertises a Bonjour
+  service on your local network. The advertisement carries the display name
+  (the one you chose, or the device's own network name), the port number,
+  whether a password is on, and what the clock is doing — ready, running
+  until a given time, or paused, with its warning thresholds — so a list of
+  clocks can show the time left. Nothing else, and no cue text.
+- If you protect a display with a password, it is kept in that device's
+  keychain. A remote running Talk Clock keeps the password in its own
+  keychain only if you leave "Remember this password" on; "Forget saved
+  clocks" in Settings removes it. A browser that signs in keeps a session
+  cookie set by the display itself: it is sent only to that display on your
+  local network, expires after 30 days, and stops working when the password
+  changes. Talk Clock sets no other cookies and no third-party cookies.
+- While a device controls the display, the display shows what kind of device
+  it is ("iPhone", "Safari on Mac") so the operator can tell remotes apart.
+  This comes from the connection itself and is not stored.
+- The display keeps the screen awake while a timer runs. The app does not use
+  the camera, the microphone, your location, your contacts, or your photos.
+
+WHAT LEAVES YOUR DEVICE
+Only the timer state and the cues, and only to devices on the same local
+network that open the display's address. Nothing is sent automatically, and
+nothing is sent to us. Remember that a running display is reachable by anyone
+on that network who knows its address: they can start or stop the timer and
+put text on the speaker's screen. You choose the network and when the display
+is running.
+
+PERMISSIONS
+Local Network access is required so that other devices on your Wi-Fi can reach
+the display and find it by name. The system asks for it the first time you
+start a display or search for one; the app shows its own explanation screen
+before that system prompt. The permission is used only to accept incoming
+connections, to advertise the display, and to look for displays on the network
+you are on — it is not used to scan the network, and nothing about your
+network is recorded or transmitted. You can revoke it at any time in
+Settings → Privacy & Security → Local Network (on a Mac: System Settings →
+Privacy & Security → Local Network). Apple TV does not ask; the display
+there is always reachable on the network it is connected to.
+
+PURCHASES
+Talk Clock Pro is sold through Apple's In-App Purchase, as an auto-renewing
+subscription (monthly or yearly) or a one-time Lifetime purchase. Apple, not
+the developer, processes payment. We receive no personal or payment
+information — only whether this device holds a valid entitlement, which the
+app checks with Apple on the device. You can manage or cancel a subscription
+in Settings → [Your Name] → Subscriptions on your device.
+
+YOUR RIGHTS
+Because the app collects no personal information on the developer's side,
+there is no developer-held data for you to access, correct, export, or delete.
+- Data stored on your device can be removed by deleting the app, or inside it:
+  your own presets and cues can be deleted and settings can be reset.
+- No data about you is held anywhere else.
+
+CHILDREN
+Talk Clock is a utility for presenters and event staff. It is not directed at
+children under the age of 13 and does not knowingly collect any data from
+children.
+
+REGULATORY NOTES
+The app is designed so that no directly identifying personal information
+(name, email, IP address, advertising identifier, account ID) is collected by
+the developer or by any third party the developer uses. Any personal data that
+arises while you use the app — for example the name of a speaker you type into
+a cue, or the local address of a device that connects to your display — is
+processed on your devices and under your control; if you use the app in a
+professional or organisational context, you may be the controller of that data
+under applicable law.
+
+CONTACT
+Questions or concerns: info@porconova.com
