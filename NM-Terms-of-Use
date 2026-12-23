@@ -1,194 +1,73 @@
 NoMark — Terms of Use
 Last updated: November 26, 2026
 
-These Terms of Use ("Terms") govern your use of the NoMark app for iPhone, iPad
-and Mac, including its Share extension, Shortcuts actions and Finder Service (together, the "App"), provided by Dzianis Milasheuski, an individual
-developer based in Lithuania ("we", "us"). By downloading, installing, or using
-the App you agree to these Terms.
+These Terms of Use ("Terms") govern your use of the NoMark app for iPhone, iPad and Mac, including its Share extension, Shortcuts actions and Finder Service (together, the "App"), provided by Dzianis Milasheuski, an individual developer based in Lithuania ("we", "us"). By downloading, installing, or using the App you agree to these Terms.
 
 1. LICENSE
-We grant you a personal, non-exclusive, non-transferable, revocable license to
-use the App on Apple devices you own or control, in accordance with Apple's
-standard End User License Agreement and these Terms. The App is licensed, not
-sold, to you.
+We grant you a personal, non-exclusive, non-transferable, revocable license to use the App on Apple devices you own or control, in accordance with Apple's standard End User License Agreement and these Terms. The App is licensed, not sold, to you.
 
 2. WHAT THE APP IS
-NoMark is a metadata cleaner. It shows the hidden information stored inside the
-photos, videos and PDF documents you give it — location, camera and device
-details, dates and times, author and software names, AI and provenance labels,
-document properties — and removes the categories you choose, writing a cleaned
-copy. It operates no hosted service and holds no copy of your files. Everything
-it shows and produces is made on your device.
+NoMark is a metadata cleaner. It shows the hidden information stored inside the photos, videos and PDF documents you give it — location, camera and device details, dates and times, author and software names, AI and provenance labels, document properties — and removes the categories you choose, writing a cleaned copy. It operates no hosted service and holds no copy of your files. Everything it shows and produces is made on your device.
 
 3. WHAT THE APP DOES, AND WHAT IT CANNOT KNOW
-The App reads the file formats it supports and removes the metadata it can
-identify. Some limits follow from the nature of the task:
-- Metadata is not content. Pixels, video frames, audio, and the text and graphics
-  of a PDF page are never changed. Anything visible in the content — a face, a
-  licence plate, a street sign, a name typed on a page, a visible watermark — is
-  not metadata and stays. Invisible watermarks embedded in the image data itself
-  by some AI generators are also not metadata and stay.
-- Signed content cannot be edited, only removed. Content Credentials (C2PA)
-  manifests are dropped as a whole when any category they carry is removed; a
-  digitally signed PDF loses its signature if rewritten, which is why the App
-  asks first and can leave such files untouched.
+The App reads the file formats it supports and removes the metadata it can identify. Some limits follow from the nature of the task:
+- Metadata is not content. Pixels, video frames, audio, and the text and graphics of a PDF page are never changed. Anything visible in the content — a face, a licence plate, a street sign, a name typed on a page, a visible watermark — is not metadata and stays. Invisible watermarks embedded in the image data itself by some AI generators are also not metadata and stay.
+- Signed content cannot be edited, only removed. Content Credentials (C2PA) manifests are dropped as a whole when any category they carry is removed; a digitally signed PDF loses its signature if rewritten, which is why the App asks first and can leave such files untouched.
 - Camera RAW files are inspected but not cleaned.
-- Data the App cannot read is removed rather than kept. A vendor-specific block
-  stored after a picture (for example the wrapper some phones put around a
-  motion photo) is dropped together with any category you remove; the picture
-  and an embedded video are kept and cleaned, but a vendor feature that relied
-  on that block may stop working in the cleaned copy.
-- Password-protected PDFs are cleaned where the App supports their encryption.
-  Where it does not, the App says so and leaves the file untouched instead of
-  claiming a result it cannot verify.
-- The App verifies every cleaned copy by reading it back and refuses to deliver
-  a file that still contains what you asked to remove. Formats or vendor
-  extensions the App does not recognise may nevertheless carry information it
-  cannot see. Removing metadata from one copy of a file does not affect other
-  copies of that file that already exist, on your devices or elsewhere.
-The App is a privacy tool for the files you choose to share. It is not a
-guarantee of anonymity and must not be relied upon as the sole safeguard where
-disclosure of your identity, location or authorship could cause harm.
+- Data the App cannot read is removed rather than kept. A vendor-specific block stored after a picture (for example the wrapper some phones put around a motion photo) is dropped together with any category you remove; the picture and an embedded video are kept and cleaned, but a vendor feature that relied on that block may stop working in the cleaned copy.
+- Password-protected PDFs are cleaned where the App supports their encryption. Where it does not, the App says so and leaves the file untouched instead of claiming a result it cannot verify.
+- The App verifies every cleaned copy by reading it back and refuses to deliver a file that still contains what you asked to remove. Formats or vendor extensions the App does not recognise may nevertheless carry information it cannot see. Removing metadata from one copy of a file does not affect other copies of that file that already exist, on your devices or elsewhere.
+The App is a privacy tool for the files you choose to share. It is not a guarantee of anonymity and must not be relied upon as the sole safeguard where disclosure of your identity, location or authorship could cause harm.
 
 4. ACCEPTABLE USE
 You agree not to:
-- use the App to remove authorship, copyright, provenance or licensing
-  information from works you do not own or have no right to modify, or in any
-  way that infringes the intellectual-property or other rights of others;
-- use the App to misrepresent the origin of content where a law, a court, a
-  platform's terms or a contract you are bound by requires that origin (for
-  example, an AI-generation disclosure) to be preserved;
+- use the App to remove authorship, copyright, provenance or licensing information from works you do not own or have no right to modify, or in any way that infringes the intellectual-property or other rights of others;
+- use the App to misrepresent the origin of content where a law, a court, a platform's terms or a contract you are bound by requires that origin (for example, an AI-generation disclosure) to be preserved;
 - use the App to destroy or conceal records you are legally required to retain;
-- reverse-engineer, decompile, or attempt to extract the source code of the App,
-  except to the extent applicable law expressly permits;
-- circumvent or attempt to circumvent the free-plan limit, any Pro entitlement
-  check, payment, or licensing mechanism;
-- use the App in any way that violates applicable law or infringes the rights of
-  others.
-The files you clean and share are yours to handle. Removing metadata makes a
-file safer to share; it does not change who is responsible for sharing it.
+- reverse-engineer, decompile, or attempt to extract the source code of the App, except to the extent applicable law expressly permits;
+- circumvent or attempt to circumvent the free-plan limit, any Pro entitlement check, payment, or licensing mechanism;
+- use the App in any way that violates applicable law or infringes the rights of others.
+The files you clean and share are yours to handle. Removing metadata makes a file safer to share; it does not change who is responsible for sharing it.
 
 5. FREE PLAN, SUBSCRIPTIONS AND ONE-TIME PURCHASE ("NOMARK PRO")
-The App is free to download and includes the complete cleaning engine, every
-format and every category, for files you clean by hand in the App and through
-the Share extension, with a limit on how many files can be cleaned per
-calendar day (currently five, as shown in the App). NoMark Pro adds automation
-— Shortcuts actions and, on the Mac, cleaning whole folders and the Finder
-Service — and removes the daily limit. It is unlocked by either an
-auto-renewing subscription (monthly or yearly) or a one-time Lifetime
-purchase.
-- Free trial. The yearly plan starts with a three-day free trial for Apple
-  Accounts that have not used one before. The monthly plan has no trial.
-  Nothing is charged if you cancel before the trial ends; otherwise the first
-  billing period starts when it does.
-  The exact conditions are shown on the purchase screen and on the App Store
-  product page.
-- Billing. Payment is charged to your Apple Account when you confirm the
-  purchase. Subscriptions renew automatically at the end of each billing period
-  at the then-current price unless cancelled at least 24 hours before the end of
-  the current period.
-- Managing or cancelling. You can manage or cancel a subscription at any time in
-  Settings → [Your Name] → Subscriptions on your device. Cancellation takes
-  effect at the end of the current billing period; you keep Pro until that date.
-- Lifetime purchase. A one-time, non-recurring transaction that grants Pro for
-  as long as the App is offered on the App Store and is associated with your
-  Apple Account.
-- Restoring purchases. Previously purchased subscriptions or Lifetime
-  entitlements can be restored on a new device by signing in with the same Apple
-  Account and using Restore Purchases in the App.
-- Refunds. All payments are processed by Apple. Refund requests are handled by
-  Apple under its policies; you can request a refund at reportaproblem.apple.com.
-- Price changes. Subscription prices may change. If a price increase requires
-  your consent under Apple's rules, your subscription will not renew at the new
-  price until you agree.
+The App is free to download and includes the complete cleaning engine, every format and every category, for files you clean by hand in the App and through the Share extension, with a limit on how many files can be cleaned per calendar day (currently five, as shown in the App). NoMark Pro adds automation — Shortcuts actions and, on the Mac, cleaning whole folders and the Finder Service — and removes the daily limit. It is unlocked by either an auto-renewing subscription (monthly or yearly) or a one-time Lifetime purchase.
+- Free trial. The yearly plan starts with a three-day free trial for Apple Accounts that have not used one before. The monthly plan has no trial. Nothing is charged if you cancel before the trial ends; otherwise the first billing period starts when it does. The exact conditions are shown on the purchase screen and on the App Store product page.
+- Billing. Payment is charged to your Apple Account when you confirm the purchase. Subscriptions renew automatically at the end of each billing period at the then-current price unless cancelled at least 24 hours before the end of the current period.
+- Managing or cancelling. You can manage or cancel a subscription at any time in Settings → [Your Name] → Subscriptions on your device. Cancellation takes effect at the end of the current billing period; you keep Pro until that date.
+- Lifetime purchase. A one-time, non-recurring transaction that grants Pro for as long as the App is offered on the App Store and is associated with your Apple Account.
+- Restoring purchases. Previously purchased subscriptions or Lifetime entitlements can be restored on a new device by signing in with the same Apple Account and using Restore Purchases in the App.
+- Refunds. All payments are processed by Apple. Refund requests are handled by Apple under its policies; you can request a refund at reportaproblem.apple.com.
+- Price changes. Subscription prices may change. If a price increase requires your consent under Apple's rules, your subscription will not renew at the new price until you agree.
 
 6. YOUR FILES
-The App works on copies you give it and writes cleaned copies where you tell it
-to. We hold no copy and cannot see, retrieve, or restore any file. Originals are
-changed only when you explicitly choose to replace them; on iPhone and iPad a
-deletion from your photo library always goes through Apple's own confirmation,
-and on the Mac a replaced original is moved to the Trash rather than deleted.
-When a photo in your library is replaced, the cleaned copy takes over its
-capture date, favourite and hidden status and its albums inside Photos; these
-are library attributes, not metadata written into the file. Originals that
-also hold a RAW file or an edit history are kept, and the App tells you so.
-Cleaned copies that you have not saved, shared or delivered are discarded when
-you end a batch, after the App asks. Keep your own backups: the App is not a
-backup tool and a cleaned copy is not a substitute for the original.
+The App works on copies you give it and writes cleaned copies where you tell it to. We hold no copy and cannot see, retrieve, or restore any file. Originals are changed only when you explicitly choose to replace them; on iPhone and iPad a deletion from your photo library always goes through Apple's own confirmation, and on the Mac a replaced original is moved to the Trash rather than deleted. When a photo in your library is replaced, the cleaned copy takes over its capture date, favourite and hidden status and its albums inside Photos; these are library attributes, not metadata written into the file. Originals that also hold a RAW file or an edit history are kept, and the App tells you so. Cleaned copies that you have not saved, shared or delivered are discarded when you end a batch, after the App asks. Keep your own backups: the App is not a backup tool and a cleaned copy is not a substitute for the original.
 
 7. NO WARRANTY
-The App is provided "as is" and "as available", without warranty of any kind.
-The metadata it finds and removes is limited as described in Section 3; a file
-produced by software the App has not seen may carry information in places the
-App does not inspect. To the maximum extent permitted by applicable law, we
-disclaim all implied warranties, including merchantability, fitness for a
-particular purpose, and non-infringement.
+The App is provided "as is" and "as available", without warranty of any kind. The metadata it finds and removes is limited as described in Section 3; a file produced by software the App has not seen may carry information in places the App does not inspect. To the maximum extent permitted by applicable law, we disclaim all implied warranties, including merchantability, fitness for a particular purpose, and non-infringement.
 
 8. LIMITATION OF LIABILITY
-To the maximum extent permitted by applicable law, the developer shall not be
-liable for any indirect, incidental, special, or consequential damages, or for
-any loss of profits, data, or access — including loss of a file, of its
-metadata, of a Live Photo pairing or of a document signature, or any
-consequence of information that remained in a shared file — arising from your
-use of, or inability to use, the App. The developer's total liability,
-regardless of the form of action, shall not exceed the amount you paid (if any)
-for the App or the relevant in-app purchase in the twelve months preceding the
-event giving rise to the liability. Nothing in these Terms limits any liability
-that cannot be limited under applicable law.
+To the maximum extent permitted by applicable law, the developer shall not be liable for any indirect, incidental, special, or consequential damages, or for any loss of profits, data, or access — including loss of a file, of its metadata, of a Live Photo pairing or of a document signature, or any consequence of information that remained in a shared file — arising from your use of, or inability to use, the App. The developer's total liability, regardless of the form of action, shall not exceed the amount you paid (if any) for the App or the relevant in-app purchase in the twelve months preceding the event giving rise to the liability. Nothing in these Terms limits any liability that cannot be limited under applicable law.
 
 9. INTELLECTUAL PROPERTY
-The App, including its name, brand, design, source code, icons, and all other
-materials provided by the developer, is owned by the developer and protected by
-copyright and other intellectual-property laws. No rights are granted to you
-other than the limited license described in Section 1. Your files, the cleaned
-copies and the reports the App produces from them stay yours: we claim no
-ownership of them and hold no copy.
+The App, including its name, brand, design, source code, icons, and all other materials provided by the developer, is owned by the developer and protected by copyright and other intellectual-property laws. No rights are granted to you other than the limited license described in Section 1. Your files, the cleaned copies and the reports the App produces from them stay yours: we claim no ownership of them and hold no copy.
 
 10. THIRD-PARTY COMPONENTS
-The App is built on Apple frameworks — ImageIO, AVFoundation, PDFKit, Photos,
-StoreKit, App Intents and SwiftUI — and use of those features is subject to
-Apple's terms. The App ships no third-party code. "Content Credentials" and
-"C2PA" refer to the open Coalition for Content Provenance and Authenticity
-specification; the App reads and removes such manifests and is not affiliated
-with or endorsed by the C2PA.
+The App is built on Apple frameworks — ImageIO, AVFoundation, PDFKit, Photos, StoreKit, App Intents and SwiftUI — and use of those features is subject to Apple's terms. The App ships no third-party code. "Content Credentials" and "C2PA" refer to the open Coalition for Content Provenance and Authenticity specification; the App reads and removes such manifests and is not affiliated with or endorsed by the C2PA.
 
 11. PRIVACY
-Your use of the App is also governed by the NoMark Privacy Policy, which is
-incorporated into these Terms by reference.
+Your use of the App is also governed by the NoMark Privacy Policy, which is incorporated into these Terms by reference.
 
 12. UPDATES AND AVAILABILITY
-We may update the App from time to time to add features, fix bugs, support new
-file formats, or comply with platform requirements, and may discontinue features
-or the App itself with reasonable notice where practicable. Support for a
-particular format, vendor extension or metadata standard may change as those
-standards change. We may also revise these Terms; the date at the top reflects
-the most recent revision, and continued use after a revision constitutes
-acceptance.
+We may update the App from time to time to add features, fix bugs, support new file formats, or comply with platform requirements, and may discontinue features or the App itself with reasonable notice where practicable. Support for a particular format, vendor extension or metadata standard may change as those standards change. We may also revise these Terms; the date at the top reflects the most recent revision, and continued use after a revision constitutes acceptance.
 
 13. TERMINATION
-These Terms remain in effect for as long as you use the App. We may suspend or
-terminate your right to use the App if you materially breach these Terms. You
-can terminate at any time by deleting the App from your devices. Termination
-does not by itself entitle you to a refund of any amount paid through the App
-Store; refund requests must be addressed to Apple under Section 5.
+These Terms remain in effect for as long as you use the App. We may suspend or terminate your right to use the App if you materially breach these Terms. You can terminate at any time by deleting the App from your devices. Termination does not by itself entitle you to a refund of any amount paid through the App Store; refund requests must be addressed to Apple under Section 5.
 
 14. GOVERNING LAW
-These Terms are governed by the laws of the Republic of Lithuania, without
-regard to its conflict-of-laws principles, and, to the extent applicable, by the
-mandatory consumer-protection laws of your country of residence. Any dispute
-arising out of or in connection with these Terms shall be brought before the
-competent courts of Lithuania, except where mandatory law assigns exclusive
-jurisdiction to the courts of your country of residence.
+These Terms are governed by the laws of the Republic of Lithuania, without regard to its conflict-of-laws principles, and, to the extent applicable, by the mandatory consumer-protection laws of your country of residence. Any dispute arising out of or in connection with these Terms shall be brought before the competent courts of Lithuania, except where mandatory law assigns exclusive jurisdiction to the courts of your country of residence.
 
 15. APPLE-SPECIFIC TERMS
-You acknowledge that these Terms are concluded between you and the developer
-only, and not with Apple. Apple is not responsible for the App or its content
-and has no obligation to provide maintenance or support for the App. In the
-event the App fails to conform to any applicable warranty, you may notify Apple,
-and Apple may refund the purchase price; to the maximum extent permitted by law,
-Apple has no other warranty obligation regarding the App. Apple is a third-party
-beneficiary of these Terms and, upon your acceptance, will have the right to
-enforce them against you.
+You acknowledge that these Terms are concluded between you and the developer only, and not with Apple. Apple is not responsible for the App or its content and has no obligation to provide maintenance or support for the App. In the event the App fails to conform to any applicable warranty, you may notify Apple, and Apple may refund the purchase price; to the maximum extent permitted by law, Apple has no other warranty obligation regarding the App. Apple is a third-party beneficiary of these Terms and, upon your acceptance, will have the right to enforce them against you.
 
 CONTACT
 Questions about these Terms: info@porconova.com
